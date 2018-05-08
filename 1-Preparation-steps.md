@@ -27,4 +27,4 @@ are supposed to be changed to real addresses of Core and Cloud services during i
 | AuthenticationAuthorizationManager (LAAM)                      | https://mySSP:8443                          |
 | Smart Space Middleware                   | https://mySSP:8080                         |
 
-In this table, mySSP is your platform DNS entry. In next sections we use concrete examples with symbiotedoc.tel.fer.hr DNS entry.
+In this table, **mySSP** is your platform DNS entry.
