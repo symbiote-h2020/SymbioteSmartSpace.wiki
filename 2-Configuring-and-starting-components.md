@@ -1,0 +1,1 @@
+In this chapter, we describe the procedure to deploy the components required in L3/L4. In this example, we clone our components in the folder _**/opt/symbiote**_
