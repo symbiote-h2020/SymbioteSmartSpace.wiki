@@ -23,7 +23,7 @@ are supposed to be changed to real addresses of Core and Cloud services during i
 | Admin GUI                                      | https://symbiote-open.man.poznan.pl/administration     |
 | Cloud Core Interface                           | https://symbiote-open.man.poznan.pl/cloudCoreInterface |
 | Core Interface                                 | https://symbiote-open.man.poznan.pl/coreInterface      |
-| AuthenticationAuthorizationManager (LAAM)                      | https://mySSP:8443                          |
-| Smart Space Middleware                   | https://mySSP:8080                         |
+| AuthenticationAuthorizationManager (LAAM)                      | https://ssp.symbiote.org:8443                          |
+| Smart Space Middleware                   | https://ssp.symbiote.org:8080                         |
 
-In this table, **_mySSP_** is your platform DNS entry.
+In this table, **_ssp.symbiote.org_** is your SSP DNS entry.
