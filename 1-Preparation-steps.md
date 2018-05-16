@@ -12,7 +12,7 @@ In order to make your platform L3/4-compliant to need to deploy the components d
 
 | Component                                        | Supported Version | Exposed ports | Purpose                                                                                                                                                                                             |
 |--------------------------------------------------|-------------------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Smart Space Middleware | 2.+               | 8080    | It includes all the necessary components (e.g. innkeeper, RAP).                                                                                                  |
+| Symbiote Smart Space | 2.+               | 8080    | It includes all the necessary components (e.g. innkeeper, RAP).                                                                                                  |
 | Local AuthenticationAuthorizationManager                       |  3.1+              | 8443 - HTTP  | This component is responsible for security. This is LAAM (Local Authentication and Authorisation Manager). This port is used for communication to Core services.                                                                                 |
 
 For the example integration process described below, we assume the following addresses of various Core and Cloud components (NOTE: those
@@ -24,6 +24,6 @@ are supposed to be changed to real addresses of Core and Cloud services during i
 | Cloud Core Interface                           | https://symbiote-open.man.poznan.pl/cloudCoreInterface |
 | Core Interface                                 | https://symbiote-open.man.poznan.pl/coreInterface      |
 | AuthenticationAuthorizationManager (LAAM)                      | https://ssp.symbiote.org:8443                          |
-| SymbIoTe Smart Space                   | https://ssp.symbiote.org:8080                         |
+| Symbiote Smart Space                   | https://ssp.symbiote.org:8080                         |
 
 In this table, **_ssp.symbiote.org_** is your SSP DNS entry.
