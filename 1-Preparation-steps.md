@@ -1,4 +1,5 @@
-In order to make your platform L3/4-compliant to need to deploy the components described below
+Potentially any machine that can run the software described below and has a WiFi access point capability can be a symbIoTe-compliant gateway.
+You need to deploy the components described below:
 
 ***Infrastructure components***
 
